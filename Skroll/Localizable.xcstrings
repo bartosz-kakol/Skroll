@@ -1,0 +1,1361 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "%lld apps" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld app"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld apps"
+                }
+              }
+            }
+          }
+        },
+        "pl" : {
+          "variations" : {
+            "plural" : {
+              "few" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld aplikacje"
+                }
+              },
+              "many" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld aplikacji"
+                }
+              },
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld aplikacja"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld aplikacji"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld events" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld event"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld events"
+                }
+              }
+            }
+          }
+        },
+        "pl" : {
+          "variations" : {
+            "plural" : {
+              "few" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld zdarzenia"
+                }
+              },
+              "many" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld zdarzeń"
+                }
+              },
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld zdarzenie"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld zdarzenia"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "A check only downloads the list of releases from GitHub. Nothing about your Mac is sent." : {
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sprawdzanie pobiera tylko listę wydań z GitHuba. Żadne informacje o Twoim Macu nie są wysyłane."
+          }
+        }
+      }
+    },
+    "Accessibility access" : {
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Uprawnienia dostępności"
+          }
+        }
+      }
+    },
+    "Active" : {
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Działa"
+          }
+        }
+      }
+    },
+    "Add" : {
+      "comment" : "Confirm button of the panel for choosing fallback apps",
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dodaj"
+          }
+        }
+      }
+    },
+    "Add App" : {
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dodaj aplikację"
+          }
+        }
+      }
+    },
+    "Another app is already smoothing the wheel" : {
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Inna aplikacja już wygładza przewijanie kółkiem"
+          }
+        }
+      }
+    },
+    "App icon" : {
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ikona aplikacji"
+          }
+        }
+      }
+    },
+    "Apps listed under Fallback Apps scroll this way. Everything else uses the default behavior." : {
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tak przewijają aplikacje z listy Wyjątki. Wszystkie pozostałe używają zachowania domyślnego."
+          }
+        }
+      }
+    },
+    "Balanced" : {
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zrównoważony"
+          }
+        }
+      }
+    },
+    "Behaviors" : {
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zachowania"
+          }
+        }
+      }
+    },
+    "Check for Updates…" : {
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sprawdź uaktualnienia…"
+          }
+        }
+      }
+    },
+    "Check for updates automatically" : {
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Automatycznie sprawdzaj uaktualnienia"
+          }
+        }
+      }
+    },
+    "Choose from Applications…" : {
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wybierz z folderu Aplikacje…"
+          }
+        }
+      }
+    },
+    "Clear" : {
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wyczyść"
+          }
+        }
+      }
+    },
+    "Copy All" : {
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kopiuj wszystko"
+          }
+        }
+      }
+    },
+    "Could not start" : {
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nie udało się uruchomić"
+          }
+        }
+      }
+    },
+    "Curve" : {
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Krzywa"
+          }
+        }
+      }
+    },
+    "Custom" : {
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Własny"
+          }
+        }
+      }
+    },
+    "Default" : {
+      "comment" : "Pane for the default (smooth) scrolling behavior",
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Domyślne"
+          }
+        }
+      }
+    },
+    "Development builds do not look for updates." : {
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wersje deweloperskie nie sprawdzają uaktualnień."
+          }
+        }
+      }
+    },
+    "Distance" : {
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dystans"
+          }
+        }
+      }
+    },
+    "Download and install updates automatically" : {
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Automatycznie pobieraj i instaluj uaktualnienia"
+          }
+        }
+      }
+    },
+    "Each step jumps exactly this far, with no animation and no speed-up." : {
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Każdy krok przeskakuje dokładnie o tyle, bez animacji i bez przyspieszania."
+          }
+        }
+      }
+    },
+    "Each step jumps this many lines, with no animation and no speed-up. How tall a line is is up to the app being scrolled." : {
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Każdy krok przeskakuje o tyle wierszy, bez animacji i bez przyspieszania. Wysokość wiersza zależy od przewijanej aplikacji."
+          }
+        }
+      }
+    },
+    "Enable Skroll" : {
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Włącz Skroll"
+          }
+        }
+      }
+    },
+    "Event Monitor" : {
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Monitor zdarzeń"
+          }
+        }
+      }
+    },
+    "Every app scrolls with the default behavior. Add the ones that misbehave with smooth scrolling, such as games, remote desktops or apps that animate scrolling themselves." : {
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wszystkie aplikacje przewijają z zachowaniem domyślnym. Dodaj te, które źle działają z płynnym przewijaniem, np. gry, zdalne pulpity albo aplikacje, które same animują przewijanie."
+          }
+        }
+      }
+    },
+    "Fallback" : {
+      "comment" : "Pane for the fallback (fixed step) scrolling behavior",
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zapasowe"
+          }
+        }
+      }
+    },
+    "Fallback Apps" : {
+      "comment" : "Pane listing the apps that use the fallback behavior",
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wyjątki"
+          }
+        }
+      }
+    },
+    "Fast-scroll boost" : {
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wzmocnienie szybkiego przewijania"
+          }
+        }
+      }
+    },
+    "General" : {
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ogólne"
+          }
+        }
+      }
+    },
+    "Gentle start" : {
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Łagodny start"
+          }
+        }
+      }
+    },
+    "Glide time" : {
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Czas zwalniania"
+          }
+        }
+      }
+    },
+    "Grant Accessibility Access…" : {
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Przyznaj uprawnienia dostępności…"
+          }
+        }
+      }
+    },
+    "Grant Access…" : {
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Przyznaj dostęp…"
+          }
+        }
+      }
+    },
+    "Granted" : {
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Przyznane"
+          }
+        }
+      }
+    },
+    "Handled by Logi Options+" : {
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Obsługiwane przez Logi Options+"
+          }
+        }
+      }
+    },
+    "Hard start" : {
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ostry start"
+          }
+        }
+      }
+    },
+    "Hold Shift to scroll sideways" : {
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Przytrzymaj Shift, aby przewijać w poziomie"
+          }
+        }
+      }
+    },
+    "Holds speed" : {
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Utrzymuje prędkość"
+          }
+        }
+      }
+    },
+    "Linear" : {
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Liniowy"
+          }
+        }
+      }
+    },
+    "Lines" : {
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wiersze"
+          }
+        }
+      }
+    },
+    "Lines per step" : {
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wiersze na krok"
+          }
+        }
+      }
+    },
+    "Logitech wheel" : {
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kółko Logitech"
+          }
+        }
+      }
+    },
+    "Long glide" : {
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Długi poślizg"
+          }
+        }
+      }
+    },
+    "Long soft tail" : {
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Długie wygaszanie"
+          }
+        }
+      }
+    },
+    "Mouse" : {
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mysz"
+          }
+        }
+      }
+    },
+    "No fallback apps" : {
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Brak wyjątków"
+          }
+        }
+      }
+    },
+    "No supported Logitech wheel connected" : {
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nie podłączono obsługiwanej myszy Logitech"
+          }
+        }
+      }
+    },
+    "Not granted" : {
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nieprzyznane"
+          }
+        }
+      }
+    },
+    "Off" : {
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wyłączone"
+          }
+        }
+      }
+    },
+    "One wheel step" : {
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jeden krok kółka"
+          }
+        }
+      }
+    },
+    "Only affects mouse wheels. The trackpad keeps following the macOS scroll direction setting." : {
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dotyczy tylko kółek myszy. Gładzik nadal stosuje ustawienie kierunku przewijania z macOS."
+          }
+        }
+      }
+    },
+    "Open Settings…" : {
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Otwórz Ustawienia…"
+          }
+        }
+      }
+    },
+    "Open at login" : {
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Otwieraj po zalogowaniu"
+          }
+        }
+      }
+    },
+    "Open now" : {
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Otwarte teraz"
+          }
+        }
+      }
+    },
+    "Pause" : {
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wstrzymaj"
+          }
+        }
+      }
+    },
+    "Peak %lld px/s · done after %@" : {
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Szczyt %lld px/s · koniec po %@"
+          }
+        }
+      }
+    },
+    "Pixels" : {
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Piksele"
+          }
+        }
+      }
+    },
+    "Pixels per step" : {
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Piksele na krok"
+          }
+        }
+      }
+    },
+    "Precision (%lld reports per step)" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Precision (%lld report per step)"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Precision (%lld reports per step)"
+                }
+              }
+            }
+          }
+        },
+        "pl" : {
+          "variations" : {
+            "plural" : {
+              "few" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Precyzyjny (%lld raporty na krok)"
+                }
+              },
+              "many" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Precyzyjny (%lld raportów na krok)"
+                }
+              },
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Precyzyjny (%lld raport na krok)"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Precyzyjny (%lld raportu na krok)"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "Precision scrolling" : {
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Precyzyjne przewijanie"
+          }
+        }
+      }
+    },
+    "Precision scrolling is remembered separately for the default and the fallback behavior. Skroll switches the wheel as you move between apps." : {
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Precyzyjne przewijanie jest zapamiętywane osobno dla zachowania domyślnego i zapasowego. Skroll przełącza kółko, gdy przechodzisz między aplikacjami."
+          }
+        }
+      }
+    },
+    "Preset" : {
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Profil"
+          }
+        }
+      }
+    },
+    "Quit Skroll" : {
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zakończ Skroll"
+          }
+        }
+      }
+    },
+    "Read by Skroll" : {
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Odczytywane przez Skroll"
+          }
+        }
+      }
+    },
+    "Reads the wheel's fine movements and scrolls once they add up to a full step." : {
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Odczytuje drobne ruchy kółka i przewija, gdy złożą się na pełny krok."
+          }
+        }
+      }
+    },
+    "Reads the wheel's fine movements, so the jump is spread across the step instead of landing at once." : {
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Odczytuje drobne ruchy kółka, więc przeskok rozkłada się na cały krok, zamiast nastąpić od razu."
+          }
+        }
+      }
+    },
+    "Reads the wheel's fine movements, so the page starts to follow before a full step clicks in." : {
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Odczytuje drobne ruchy kółka, więc strona zaczyna się przesuwać, zanim krok w pełni zaskoczy."
+          }
+        }
+      }
+    },
+    "Remove" : {
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Usuń"
+          }
+        }
+      }
+    },
+    "Reverse mouse wheel direction" : {
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Odwróć kierunek kółka myszy"
+          }
+        }
+      }
+    },
+    "Scroll anywhere with this pane open. Each line shows where an event came from, the numbers it carried, and how many wheel steps Skroll read from it." : {
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Przewijaj w dowolnym miejscu, gdy ten panel jest otwarty. Każdy wiersz pokazuje, skąd przyszło zdarzenie, jakie niosło wartości i ile kroków kółka odczytał z niego Skroll."
+          }
+        }
+      }
+    },
+    "Scroll by" : {
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Przewijaj o"
+          }
+        }
+      }
+    },
+    "Scroll here to feel the current settings. The marks are 10 px apart." : {
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Przewiń tutaj, aby wypróbować bieżące ustawienia. Kreski są co 10 px."
+          }
+        }
+      }
+    },
+    "Scroll test area" : {
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Obszar testowy przewijania"
+          }
+        }
+      }
+    },
+    "Scrolling" : {
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Przewijanie"
+          }
+        }
+      }
+    },
+    "Sent straight to macOS" : {
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wysyłane prosto do macOS"
+          }
+        }
+      }
+    },
+    "Settings…" : {
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ustawienia…"
+          }
+        }
+      }
+    },
+    "Show in the Dock" : {
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pokazuj w Docku"
+          }
+        }
+      }
+    },
+    "Show in the menu bar" : {
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pokazuj na pasku menu"
+          }
+        }
+      }
+    },
+    "Skroll" : {
+      "shouldTranslate" : false
+    },
+    "Skroll %@ is available" : {
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dostępny jest Skroll %@"
+          }
+        }
+      }
+    },
+    "Skroll is turned off" : {
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Skroll jest wyłączony"
+          }
+        }
+      }
+    },
+    "Skroll keeps working with both turned off. To come back to these settings, open Skroll again from Finder, Spotlight or Launchpad." : {
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Skroll działa dalej, nawet gdy obie opcje są wyłączone. Aby wrócić do tych ustawień, otwórz Skroll ponownie z Findera, Spotlight lub Launchpada."
+          }
+        }
+      }
+    },
+    "Skroll leaves scrolling that arrives pre-smoothed untouched. Quit the other scrolling utility so Skroll can take over." : {
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Skroll nie zmienia przewijania, które przychodzi już wygładzone. Zakończ inne narzędzie do przewijania, aby Skroll mógł przejąć jego rolę."
+          }
+        }
+      }
+    },
+    "Skroll needs Accessibility access" : {
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Skroll potrzebuje uprawnień dostępności"
+          }
+        }
+      }
+    },
+    "Slowing down" : {
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zwalnianie"
+          }
+        }
+      }
+    },
+    "Snappy" : {
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Żwawy"
+          }
+        }
+      }
+    },
+    "Soft start" : {
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Łagodny start"
+          }
+        }
+      }
+    },
+    "Speed curve of one wheel step" : {
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Krzywa prędkości jednego kroku kółka"
+          }
+        }
+      }
+    },
+    "Speeding up" : {
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Przyspieszanie"
+          }
+        }
+      }
+    },
+    "Standard (1 report per step)" : {
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Standardowy (1 raport na krok)"
+          }
+        }
+      }
+    },
+    "Status" : {
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stan"
+          }
+        }
+      }
+    },
+    "Step distance" : {
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dystans kroku"
+          }
+        }
+      }
+    },
+    "Step distance is the area under the curve. The boost makes each step travel further the faster you spin the wheel; slow scrolling always moves exactly the step distance." : {
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dystans kroku to pole pod krzywą. Wzmocnienie wydłuża każdy krok tym bardziej, im szybciej kręcisz kółkiem; wolne przewijanie zawsze przesuwa dokładnie o dystans kroku."
+          }
+        }
+      }
+    },
+    "Strong" : {
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Silne"
+          }
+        }
+      }
+    },
+    "The plot shows how fast the page moves over time after one step. The dashed line is where speeding up turns into slowing down. Steps that follow each other blend into one continuous motion." : {
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wykres pokazuje, jak szybko przesuwa się strona w czasie po jednym kroku. Linia przerywana oznacza miejsce, w którym przyspieszanie przechodzi w zwalnianie. Kolejne kroki łączą się w jeden płynny ruch."
+          }
+        }
+      }
+    },
+    "These apps scroll by a fixed amount per step." : {
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Te aplikacje przewijają o stałą odległość na krok."
+          }
+        }
+      }
+    },
+    "This copy was built without an update signing key, so it cannot look for updates." : {
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ta kopia została zbudowana bez klucza podpisującego uaktualnienia, więc nie może ich sprawdzać."
+          }
+        }
+      }
+    },
+    "Time" : {
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Czas"
+          }
+        }
+      }
+    },
+    "Try it" : {
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wypróbuj"
+          }
+        }
+      }
+    },
+    "Turned off" : {
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wyłączone"
+          }
+        }
+      }
+    },
+    "Turns the wheel's up and down into left and right while Shift is held." : {
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gdy Shift jest przytrzymany, ruch kółka w górę i w dół staje się ruchem w lewo i w prawo."
+          }
+        }
+      }
+    },
+    "Unknown" : {
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nieznany"
+          }
+        }
+      }
+    },
+    "Update to Skroll %@…" : {
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Uaktualnij do Skroll %@…"
+          }
+        }
+      }
+    },
+    "Updates" : {
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Uaktualnienia"
+          }
+        }
+      }
+    },
+    "Used by" : {
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Używane przez"
+          }
+        }
+      }
+    },
+    "Version" : {
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wersja"
+          }
+        }
+      }
+    },
+    "Waiting for Accessibility access" : {
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Czeka na uprawnienia dostępności"
+          }
+        }
+      }
+    },
+    "Waiting for scroll events" : {
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Oczekiwanie na zdarzenia przewijania"
+          }
+        }
+      }
+    },
+    "Wheel input" : {
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dane z kółka"
+          }
+        }
+      }
+    },
+    "Wheel mode" : {
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tryb kółka"
+          }
+        }
+      }
+    },
+    "While Skroll is on it reads the wheel itself, so the wheel settings in Logi Options+ (speed, direction, smooth scrolling) have no effect. Buttons, gestures and everything else stay with Logi Options+. The wheel is handed back when Skroll is turned off or quits." : {
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gdy Skroll jest włączony, sam odczytuje kółko, więc ustawienia kółka w Logi Options+ (prędkość, kierunek, płynne przewijanie) nie działają. Przyciski, gesty i cała reszta pozostają w Logi Options+. Skroll oddaje kółko, gdy zostanie wyłączony lub zakończony."
+          }
+        }
+      }
+    },
+    "macOS only lets apps with this permission change how scrolling behaves. Nothing is altered until you allow it." : {
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "macOS pozwala zmieniać działanie przewijania tylko aplikacjom z tym uprawnieniem. Nic się nie zmieni, dopóki na to nie zezwolisz."
+          }
+        }
+      }
+    },
+    "mode unknown" : {
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "tryb nieznany"
+          }
+        }
+      }
+    },
+    "precision mode, %lld reports per step" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "precision mode, %lld report per step"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "precision mode, %lld reports per step"
+                }
+              }
+            }
+          }
+        },
+        "pl" : {
+          "variations" : {
+            "plural" : {
+              "few" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "tryb precyzyjny, %lld raporty na krok"
+                }
+              },
+              "many" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "tryb precyzyjny, %lld raportów na krok"
+                }
+              },
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "tryb precyzyjny, %lld raport na krok"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "tryb precyzyjny, %lld raportu na krok"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "standard mode, 1 report per step" : {
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "tryb standardowy, 1 raport na krok"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.1"
+}

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<!--
+	Keys Xcode cannot generate on its own. Everything else in the app's
+	Info.plist comes from the INFOPLIST_KEY_* build settings.
+	-->
+
+	<!-- Sparkle: where updates are announced. See "Releasing" in CLAUDE.md. -->
+	<key>SUFeedURL</key>
+	<string>https://raw.githubusercontent.com/$(SKROLL_GITHUB_REPOSITORY)/main/appcast.xml</string>
+	<!-- Sparkle: the public half of the EdDSA key that signs every update.
+	     Print it with `generate_keys -p`. -->
+	<key>SUPublicEDKey</key>
+	<string>REPLACE_WITH_PUBLIC_ED_KEY</string>
+	<!-- Look for updates once a day without asking first; the switch in
+	     General settings turns it off. A check only downloads appcast.xml:
+	     no system profile is sent. -->
+	<key>SUEnableAutomaticChecks</key>
+	<true/>
+	<key>SUScheduledCheckInterval</key>
+	<integer>86400</integer>
+</dict>
+</plist>
