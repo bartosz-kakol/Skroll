@@ -227,12 +227,14 @@ except ValueError:
 
     step "Updating appcast.xml"
     # The work folder holds only the new disk image, so earlier entries keep their own
-    # download URLs and no delta updates are made.
+    # download URLs and no delta updates are made. generate_appcast mounts the
+    # disk image with hdiutil options that macOS warns are deprecated; the
+    # warning is harmless, so it is hidden like dmgbuild's.
     "$bin/generate_appcast" \
         --download-url-prefix "https://github.com/$repository/releases/download/v$version/" \
         --link "https://github.com/$repository" \
         --embed-release-notes \
-        "$work"
+        "$work" 2> >(grep -v 'is deprecated' >&2)
     # generate_appcast leaves an entry unsigned, without a word, when the
     # app's SUPublicEDKey differs from the signing key. Installed copies
     # would refuse such an update.
