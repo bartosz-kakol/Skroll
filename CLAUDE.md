@@ -80,11 +80,11 @@ Each step starts a pulse whose distance is released along `ScrollCurve`; pulses 
 
 ## Releasing
 
-Installed copies download `appcast.xml` from the repository's `main` branch once a day. When it lists a newer build, they download the disk image from the GitHub release, check its EdDSA signature and install the app from it. A release is a signed and notarized disk image (`Skroll-1.1.dmg`) holding the notarized app, attached to a GitHub release named after its tag (`v1.1`), plus a new entry in `appcast.xml`. The same file serves people installing by hand and Sparkle. The user makes tags and GitHub releases by hand; `scripts/release.sh` does the Sparkle part.
+Installed copies download `appcast.xml` from the repository's default branch (`HEAD` in the URL, so `master` today) once a day. When it lists a newer build, they download the disk image from the GitHub release, check its EdDSA signature and install the app from it. A release is a signed and notarized disk image (`Skroll-1.1.dmg`) holding the notarized app, attached to a GitHub release named after its tag (`v1.1`), plus a new entry in `appcast.xml`. The same file serves people installing by hand and Sparkle. The user makes tags and GitHub releases by hand; `scripts/release.sh` does the Sparkle part.
 
 ### One-time setup
 
-1. **Repository name.** `SKROLL_GITHUB_REPOSITORY` in the target's build settings is `<owner>/<repo>`. `Info.plist` builds the feed URL from it (`https://raw.githubusercontent.com/<owner>/<repo>/main/appcast.xml`), and the release script reads the URL back from the app. It ships inside every build, so it must not change after the first release.
+1. **Repository name.** `SKROLL_GITHUB_REPOSITORY` in the target's build settings is `<owner>/<repo>`. `Info.plist` builds the feed URL from it (`https://raw.githubusercontent.com/<owner>/<repo>/HEAD/appcast.xml`), and the release script reads the URL back from the app. It ships inside every build, so it must not change after the first release.
 2. **Signing key.** `"$(scripts/release.sh --sparkle-bin)/generate_keys"` creates the key, keeps the private half in the login Keychain, and prints the public half, which goes in `Info.plist` under `SUPublicEDKey`. This is the user's to run; never create or replace the key yourself.
 3. **Back up the private key** with `generate_keys -x <file>`. If it is lost, installed copies can never be updated again.
 4. **Notarization credentials** for the disk image: `xcrun notarytool store-credentials Skroll` saves them in the Keychain under the name `Skroll` (another name goes in `SKROLL_NOTARY_PROFILE`). It asks for an Apple ID with an app-specific password, or an App Store Connect API key. Also the user's to run.
@@ -99,7 +99,7 @@ Until step 2 is done, release builds show "built without an update signing key" 
 4. `scripts/release.sh <exported Skroll.app> [notes.md]` checks that the app is signed with a Developer ID, notarized, carries the Keychain's update key and has a new build number. It writes `build/release/v<version>/Skroll-<version>.dmg`, signs it with the app's Developer ID, notarizes and staples it (a few minutes), and adds it to `appcast.xml`.
 5. Tag `v<version>`, push the tag, and create the GitHub release with that disk image attached **under exactly that name**. Never rebuild or re-staple it: the appcast's signature covers those exact bytes.
 6. `scripts/release.sh --verify` checks that the newest download in `appcast.xml` is live and has the signed size.
-7. Commit and push `appcast.xml` to `main`. This is what offers the update to everyone, so it comes last.
+7. Commit and push `appcast.xml` to the default branch. This is what offers the update to everyone, so it comes last.
 
 To pull a broken release, revert the `appcast.xml` commit; copies that already updated stay updated.
 

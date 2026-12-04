@@ -70,7 +70,7 @@
         "PRODUCT_BUNDLE_IDENTIFIER": "pl.bartekk.Skroll",
         "PRODUCT_NAME": "$(TARGET_NAME)",
         "REGISTER_APP_GROUPS": "YES",
-        "SKROLL_GITHUB_REPOSITORY": "bartekk/Skroll",
+        "SKROLL_GITHUB_REPOSITORY": "bartosz-kakol/Skroll",
         "STRING_CATALOG_GENERATE_SYMBOLS": "YES",
         "SWIFT_APPROACHABLE_CONCURRENCY": "YES",
         "SWIFT_DEFAULT_ACTOR_ISOLATION": "MainActor",

@@ -9,7 +9,7 @@
 
 	<!-- Sparkle: where updates are announced. See "Releasing" in CLAUDE.md. -->
 	<key>SUFeedURL</key>
-	<string>https://raw.githubusercontent.com/$(SKROLL_GITHUB_REPOSITORY)/main/appcast.xml</string>
+	<string>https://raw.githubusercontent.com/$(SKROLL_GITHUB_REPOSITORY)/HEAD/appcast.xml</string>
 	<!-- Sparkle: the public half of the EdDSA key that signs every update.
 	     Print it with `generate_keys -p`. -->
 	<key>SUPublicEDKey</key>

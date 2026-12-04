@@ -128,7 +128,7 @@ verify() {
     [[ "$size" == "$length" ]] || fail "the download is $size bytes, but appcast.xml signed $length bytes. Upload the disk image from build/release/ again."
 
     echo
-    echo "Build $build is live. Commit and push appcast.xml to main to offer it to everyone:"
+    echo "Build $build is live. Commit and push appcast.xml to the default branch to offer it to everyone:"
     echo "    git add appcast.xml && git commit -m \"Appcast: build $build\" && git push"
 }
 
@@ -149,7 +149,7 @@ prepare() {
     key=$(plist_value "$app" SUPublicEDKey)
     [[ "$build" =~ ^[0-9]+$ ]] || fail "the build number ($build) must be a whole number; Sparkle compares it to find newer versions"
 
-    # https://raw.githubusercontent.com/<owner>/<repo>/main/appcast.xml
+    # https://raw.githubusercontent.com/<owner>/<repo>/HEAD/appcast.xml
     local repository
     repository=$(sed -En 's#^https://raw\.githubusercontent\.com/([^/]+/[^/]+)/.*#\1#p' <<<"$feed")
     [[ -n "$repository" && "$repository" != OWNER/* ]] \
@@ -247,7 +247,7 @@ Ready. Next:
        $work/$archive
      under exactly that name.
   2. Run scripts/release.sh --verify
-  3. Commit and push appcast.xml to main. Installed copies see the update
+  3. Commit and push appcast.xml to the default branch. Installed copies see the update
      on their next check.
 EOF
 }

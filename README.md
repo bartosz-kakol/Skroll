@@ -9,7 +9,7 @@
 
 Built to get along with Logitech mice and Logi Options+.
 
-[Download the latest release](about:blank) · macOS 14 Sonoma or later
+[Download the latest release](https://github.com/bartosz-kakol/Skroll/releases/latest) · macOS 14 Sonoma or later
 
 </div>
 
